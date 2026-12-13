@@ -1,0 +1,15 @@
+# 前端依赖和构建产物
+frontend/node_modules/
+frontend/dist/
+
+# 后端编译产物和数据库
+backend/target/
+backend/data/
+
+# IDE配置
+.idea/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
