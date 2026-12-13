@@ -8,7 +8,8 @@ import axios from 'axios'
 const request = axios.create({
 //SpringBoot默认跑在8080,浏览器地址栏直接访问http://localhost:8080/api/questions能看到JSON就说明后端在跑
     // 基础地址。之后写接口时，写 `/api/questions` 就会自动拼成 `http://localhost:8080/api/questions`
-    baseURL: 'http://localhost:8080',
+    // 【修改】http://localhost:8080→Cloudflare隧道公网地址，原因：线上前端的localhost指向用户自己的电脑，必须改成后端公网地址
+    baseURL: 'https://jpg-kelkoo-taxes-sentences.trycloudflare.com',
     // 5秒还没回来就报错，不许页面一直转圈
     timeout: 5000
 })
