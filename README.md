@@ -139,6 +139,8 @@ CLS从0变成0.075，仍低于0.1的良好线。图片设了固定高度，加�
 
 ## 线上地址
 
-前端已部署：https://comfy-croissant-d8bf54.netlify.app
+前端已部署：https://regal-bonbon-a5dd96.netlify.app
 
-当前线上页面会显示数据加载失败，因为前端request.ts里的baseURL写的是localhost:8080，线上访问时这个地址指向用户自己的电脑。等后端部署到公网后，把baseURL改成后端公网地址即可连上。
+后端通过Cloudflare Tunnel把本机8080端口暴露成公网HTTPS地址，前端request.ts里的baseURL指向该隧道地址，线上页面可正常增删改查。
+
+演示时需保持本机后端和隧道进程运行。隧道地址为临时分配，重启进程后会变化，届时更新baseURL并重新构建部署前端即可。
